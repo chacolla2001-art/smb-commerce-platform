@@ -42,7 +42,7 @@ export function FlashDealBanner({ title, discount, endDate }: FlashDealBannerPro
   const pad = (n: number) => n.toString().padStart(2, "0");
 
   return (
-    <div className="bg-gradient-to-r from-red-500 via-orange-500 to-yellow-500 text-white rounded-xl p-4 sm:p-6">
+    <div className="bg-red-500 text-white rounded-xl p-4 sm:p-6">
       <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <Flame className="h-8 w-8 animate-pulse" />

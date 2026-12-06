@@ -5,6 +5,19 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        brand: {
+          50: "#f0f6f3",
+          100: "#e0ece5",
+          200: "#c0d8ca",
+          300: "#97bea7",
+          400: "#6da484",
+          500: "#498e66",
+          600: "#2E7D4F",
+          700: "#286b45",
+          800: "#22593b",
+          900: "#1d4832",
+          950: "#173528",
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

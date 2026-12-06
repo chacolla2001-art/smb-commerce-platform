@@ -34,7 +34,7 @@ export default async function AdminDashboard() {
         {[
           { icon: DollarSign, label: "Ingresos Totales", value: formatPrice(revenue), color: "text-green-500", bg: "bg-green-500/10" },
           { icon: ShoppingBag, label: "Total Pedidos", value: orderCount, color: "text-blue-500", bg: "bg-blue-500/10", extra: `${pendingOrders} pendientes` },
-          { icon: Package, label: "Productos Activos", value: productCount, color: "text-purple-500", bg: "bg-purple-500/10" },
+          { icon: Package, label: "Productos Activos", value: productCount, color: "text-brand-500", bg: "bg-brand-500/10" },
           { icon: Users, label: "Usuarios", value: userCount, color: "text-orange-500", bg: "bg-orange-500/10", extra: `${vendorCount} vendedores` },
         ].map(({ icon: Icon, label, value, color, bg, extra }) => (
           <Card key={label}>

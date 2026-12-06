@@ -22,7 +22,7 @@ export function ProductImage({ src, alt, fill, width, height, className, sizes, 
     return (
       <div
         className={cn(
-          'flex items-center justify-center bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-800 dark:to-slate-900',
+          'flex items-center justify-center bg-slate-100',
           fill && 'absolute inset-0',
           className
         )}

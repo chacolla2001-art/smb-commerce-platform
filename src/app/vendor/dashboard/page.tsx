@@ -61,7 +61,7 @@ export default function VendorDashboard() {
         {[
           { icon: DollarSign, label: "Ingresos", value: formatPrice(vendor.totalRevenue), color: "text-green-500", bg: "bg-green-500/10" },
           { icon: TrendingUp, label: "Ventas", value: vendor.totalSales, color: "text-blue-500", bg: "bg-blue-500/10" },
-          { icon: Package, label: "Productos", value: vendor._count?.products || 0, color: "text-purple-500", bg: "bg-purple-500/10" },
+          { icon: Package, label: "Productos", value: vendor._count?.products || 0, color: "text-brand-500", bg: "bg-brand-500/10" },
           { icon: CreditCard, label: "Comisión", value: `${vendor.commissionRate}%`, color: "text-orange-500", bg: "bg-orange-500/10" },
         ].map(({ icon: Icon, label, value, color, bg }) => (
           <Card key={label}>

@@ -60,7 +60,7 @@ export default async function StorePage({
   return (
     <div className="min-h-screen">
       {!isFiltered && (
-        <section className="relative bg-gradient-to-br from-indigo-600 via-violet-600 to-purple-700 dark:from-indigo-900 dark:via-violet-900 dark:to-purple-900 text-white overflow-hidden">
+        <section className="relative bg-brand-600 text-white overflow-hidden">
           <div className="absolute inset-0 opacity-20">
             <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3" />
             <div className="absolute bottom-0 left-0 w-96 h-96 bg-pink-300/20 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4" />
@@ -72,11 +72,11 @@ export default async function StorePage({
                   El supermercado de la familia boliviana
                 </div>
                 <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6 leading-tight animate-slide-up">
-                  Tu mercado de <span className="bg-clip-text text-transparent bg-gradient-to-r from-pink-200 to-violet-200">confianza</span>
+                  Tu mercado de <span className=" text-pink-200">confianza</span>
                 </h1>
                 <p className="text-white/80 text-lg mb-8 max-w-lg animate-slide-up stagger-2">Abarrotes, frutas frescas, lacteos, carnes, ropa artesanal y mucho mas. Todo en un solo lugar.</p>
                 <div className="flex gap-3 flex-wrap animate-slide-up stagger-3">
-                  <a href="#productos" className="inline-flex items-center gap-2 bg-white text-indigo-800 font-bold px-6 py-3.5 rounded-xl hover:bg-white/90 hover:scale-105 active:scale-95 transition-all text-sm shadow-lg">
+                  <a href="#productos" className="inline-flex items-center gap-2 bg-white text-brand-800 font-bold px-6 py-3.5 rounded-xl hover:bg-white/90 hover:scale-105 active:scale-95 transition-all text-sm shadow-lg">
                     <ShoppingBag className="h-4 w-4" /> Empezar a Comprar
                   </a>
                   <Link href="/?featured=true" className="inline-flex items-center gap-2 border border-white/30 text-white font-semibold px-6 py-3.5 rounded-xl hover:bg-white/10 hover:scale-105 active:scale-95 transition-all text-sm backdrop-blur-sm">
@@ -164,7 +164,7 @@ export default async function StorePage({
 
         {!isFiltered && flashDeals.length > 0 && (
           <section className="mb-12" data-aos="zoom-in">
-            <div className="bg-gradient-to-r from-red-500 via-orange-500 to-yellow-500 text-white rounded-xl p-6">
+            <div className="bg-red-500 text-white rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4"><Zap className="h-6 w-6" /><h2 className="text-xl font-bold">Ofertas del Día</h2></div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                 {flashDeals.map((deal: any) => (

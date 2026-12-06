@@ -23,7 +23,7 @@ export default function AdminAnalyticsPage() {
         {[
           { icon: DollarSign, label: "Ingresos", value: formatPrice(data.revenue || 0), color: "text-green-500", bg: "bg-green-500/10" },
           { icon: ShoppingBag, label: "Pedidos", value: data.orders || 0, color: "text-blue-500", bg: "bg-blue-500/10" },
-          { icon: Package, label: "Productos", value: data.products || 0, color: "text-purple-500", bg: "bg-purple-500/10" },
+          { icon: Package, label: "Productos", value: data.products || 0, color: "text-brand-500", bg: "bg-brand-500/10" },
           { icon: Users, label: "Usuarios", value: data.users || 0, color: "text-orange-500", bg: "bg-orange-500/10" },
         ].map(({ icon: Icon, label, value, color, bg }) => (
           <Card key={label}><CardContent className="p-6">
